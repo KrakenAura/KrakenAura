@@ -35,5 +35,5 @@ Grounded in **PHP, Laravel, JavaScript, MySQL, and Figma** — while orchestrati
 - **[Portfolio (`krakenaura.github.io`)](https://krakenaura.github.io/)** — Interactive 3D hanging lanyard portfolio (`Next.js`, `Three.js`, `Rapier`)
 - **Rotera** — Mobile-first badminton social & match-rotation PWA (`Next.js`, `Supabase`)
 - **Kura** — Offline-first personal finance Android app (`Kotlin`, `Jetpack Compose`, `Room SQLite`)
-- **[Lumen](https://github.com/KrakenAura/lumen-website) & [NARA Coffee](https://github.com/KrakenAura/nara-coffee-space)** — Editorial brand identities & static edge websites
+- **[Lumen](https://lumen-website.lumenstudio4749.workers.dev/) & [NARA Coffee](https://nara-coffee-space.lumenstudio4749.workers.dev/)** — Editorial brand identities & static edge websites
 - **Agentic & Quant Systems** — Local-first multi-agent orchestration hub & MT5 research tooling (`Bun`, `SQLite`, `Python`)
