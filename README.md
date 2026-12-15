@@ -60,3 +60,11 @@ Grounded in **PHP, Laravel, JavaScript, MySQL, and Figma** — while orchestrati
 - **Kura** — Offline-first personal finance Android app (`Kotlin`, `Jetpack Compose`, `Room SQLite`)
 - **[Lumen](https://lumen-website.lumenstudio4749.workers.dev/) & [NARA Coffee](https://nara-coffee-space.lumenstudio4749.workers.dev/)** — Editorial brand identities & static edge websites
 - **Agentic & Quant Systems** — Local-first multi-agent orchestration hub & MT5 research tooling (`Bun`, `SQLite`, `Python`)
+
+## Contribution Graph
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KrakenAura/KrakenAura/output/bomberman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KrakenAura/KrakenAura/output/bomberman-contribution-graph.svg">
+  <img alt="Bomberman contribution graph" src="https://raw.githubusercontent.com/KrakenAura/KrakenAura/output/bomberman-contribution-graph.svg">
+</picture>
+
